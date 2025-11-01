@@ -1,0 +1,10 @@
+dataset,nodes,edges,scc_count,topo_time_ms,dag_sp_time_ms,dag_lp_time_ms,critical_path_length
+large1.json,25,25,17,0.154,0.000,0.021,6
+large2.json,30,30,26,0.249,0.000,0.023,13
+large3.json,40,40,32,0.175,0.000,0.022,40
+medium1.json,12,13,8,0.033,0.000,0.009,12
+medium2.json,15,15,11,0.039,0.000,0.004,12
+medium3.json,18,18,16,0.063,0.000,0.006,27
+small1.json,6,5,6,0.023,0.000,0.003,15
+small2.json,7,7,5,0.020,0.000,0.003,3
+small3.json,8,8,6,0.039,0.000,0.003,6
